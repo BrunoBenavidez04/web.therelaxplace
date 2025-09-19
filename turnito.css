@@ -1,0 +1,64 @@
+.reser {
+  text-align: center;
+  font-family: 'Georgia', 'Times New Roman', serif; /* más elegante */
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #f5f0e1; /* marrón oscuro */
+  background-color: #5c4033; /* beige */
+  width: 100%; /* ocupa todo el ancho del col-md-8 */
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+    margin-top: 20px;
+}
+.form-label{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #5c4033;
+  font-weight: bold;
+}
+.reserva::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('ft/sp.jpg') no-repeat center center;
+  background-size: cover;
+  filter: blur(8px); /* nivel de desenfoque */
+  z-index: -1; /* detrás del contenido */
+}
+.reserva form {
+    background-color: rgba(255,255,255,0.9);
+    padding: 30px;
+    border-radius: 15px;
+    color: #000;
+}
+.back-arrow {
+  position: absolute;
+  top: 50px;       /* distancia desde arriba */
+  left: 50px;      /* distancia desde la izquierda */
+  color: #fff;     /* color de la flecha */
+  text-decoration: none;
+  z-index: 1000;   /* para que quede encima de todo */
+}
+.back-arrow:hover {
+  color: #f5f0e1;  /* color al pasar el mouse */
+}
+#turnoReservado {
+    background-color: #f5f0e1; /* beige elegante */
+    color: #362219; /* marrón */
+    border: 4px solid #362219;
+    border-radius: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+.ba {
+  background-color: #5c4033; /* marrón elegante */
+  border: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #f5f0e1
+}
+.ba:hover {
+  background-color: #8B4513; /* marrón más oscuro al hacer hover */
+}

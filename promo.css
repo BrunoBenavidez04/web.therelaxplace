@@ -1,0 +1,92 @@
+ body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('ft/sp.jpg') no-repeat center center;
+  background-size: cover;
+  filter: blur(8px); /* nivel de desenfoque */
+  z-index: -1; /* detrás del contenido */
+}
+/* Fondo con imagen y blur que cubre toda la sección */
+.promociones {
+  position: relative;
+  padding: 60px 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+
+.promociones .container {
+  position: relative;
+  z-index: 1; /* coloca las cards sobre el fondo */
+}
+
+
+.promo {
+  background-color: #5c4033; /* beige elegante */
+  padding: 15px 0;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #f5f0e1; /* marrón oscuro para contraste */
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  position: relative;
+font-family: 'Georgia', 'Times New Roman', serif; /* más elegante */
+}
+
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.9);
+  color: #5c4033; /* marrón elegante */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.card h3 {
+  font-weight: bold;
+}
+
+.card h4 {
+  color: #8B4513; /* marrón oscuro */
+}
+
+.btn-dark {
+  background-color: #5c4033;
+  border: none;
+}
+
+.btn-dark:hover {
+  background-color: #8B4513;
+}
+.back-arrow {
+  position: absolute;
+  top: 50px;       /* distancia desde arriba */
+  left: 50px;      /* distancia desde la izquierda */
+  color: #fff;     /* color de la flecha */
+  text-decoration: none;
+  z-index: 1000;   /* para que quede encima de todo */
+}
+
+.back-arrow:hover {
+  color: #f5f0e1;  /* color al pasar el mouse */
+}

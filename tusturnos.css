@@ -1,0 +1,90 @@
+body {
+font-family: Arial, sans-serif;
+background: #f5f0e1; /* color de respaldo */
+}
+
+/* Fondo difuminado */
+body::before {
+content: "";
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: url('ft/sp.jpg') no-repeat center center;
+background-size: cover;
+filter: blur(8px); /* nivel de desenfoque */
+z-index: -1; /* detrás del contenido */
+}
+
+.container {
+margin-top: 50px;
+position: relative;
+z-index: 1;
+}
+
+.turno-card {
+background: rgba(255, 255, 255, 0.9);
+border: 2px solid #5c4033; /* marrón */
+border-radius: 10px;
+padding: 15px;
+margin-bottom: 15px;
+color: #5c4033;
+display: flex;
+justify-content: space-between;
+align-items: center;
+backdrop-filter: blur(3px);
+}
+.turno-info {
+flex: 1;
+}
+.btn-eliminar {
+margin-left: 10px;
+}
+.back-arrow {
+position: absolute;
+top: 50px;
+left: 50px;
+color: black;
+text-decoration: none;
+z-index: 1000;
+}
+.back-arrow:hover{
+color: black;
+}
+.titu{
+background-color: #5c4033; /* beige elegante */
+padding: 10px 0;
+text-align: center;
+font-size: 2rem;
+font-weight: bold;
+color: #f5f0e1; /* marrón oscuro para contraste */
+border-radius: 10px;
+margin-bottom: 2rem;
+position: relative;
+font-family: 'Georgia', 'Times New Roman', serif; /* más elegante */
+}
+.nt {
+display: inline-block;      /* se ajusta al texto */
+font-family: 'Georgia', 'Times New Roman', serif;
+font-size: 18px;
+font-weight: bold;
+color: #f5f0e1;             /* texto claro */
+background-color: #5c4033;  /* marrón elegante */
+padding: 10px 20px;
+border-radius: 8px;         /* bordes suaves */
+}
+.turno-info{
+     font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #5c4033;
+
+}
+.ba {
+  background-color: #5c4033; /* marrón elegante */
+  border: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #f5f0e1
+}
+.ba:hover {
+  background-color: #8B4513; /* marrón más oscuro al hacer hover */
+}

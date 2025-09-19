@@ -1,0 +1,183 @@
+/* fondo */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f5f1e9; /* beige suave */
+    color: #4a3f35; /* marrón oscuro */
+    padding-top: 80px; /* evita que el header tape contenido */
+}
+
+/* Header fijo */
+header {
+    background-color: #d8c3a5; /* marrón/beige medio */
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* titulo */
+h2 {
+color: #4a3f35;
+}
+h2:hover{
+color: #f5f1e9;
+}
+
+.btn-elegante {
+    display: inline-block;
+    margin: 10px 15px;
+    padding: 12px 30px;
+    font-size: 1.2rem;
+    font-weight: 600;
+font-family: Georgia, 'Times New Roman', Times, serif;
+    background: rgba(216, 195, 165, 0.9); /* beige/marrón semi-transparente */
+    border: 2px solid #4a3f35;
+    border-radius: 50px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+
+.btn-elegante:hover {
+    background: #4a3f35;
+    color: #f5f1e9; /* texto beige claro */
+    transform: translateY(-3px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+}
+
+
+
+
+
+
+/* Enlaces */
+.linkes {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.link ul {
+    list-style: none;
+    padding: 0;
+}
+
+.link li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+
+/* Enlaces principales */
+  .link a.link-principal {
+    text-decoration: none;
+    font-weight: 700;
+    color: #4a3f35;
+    font-size: 1.4rem; /* más grande */
+    transition: 0.3s;
+    padding: 10px 20px;
+  }
+
+
+
+    .link a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #4a3f35;
+      transition: 0.3s;
+    }
+
+    .link a:hover {
+      color: #f5f1e9;
+    }
+
+    /* Títulos */
+    .titulo, .section-title {
+      text-align: center;
+      color: #4a3f35;
+      font-weight: bold;
+      margin: 40px 0 30px;
+    }
+
+    /* Cards de servicios */
+    .card {
+      border: none;
+      border-radius: 20px;
+      background-color: #fff;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    border-radius: 20px 20px 0 0;
+    height: 300px;
+    object-fit: cover;
+}
+
+    .card-body {
+      background-color: #f5f1e9;
+      padding: 25px;
+    }
+
+    .card-title {
+      font-weight: bold;
+      color: #4a3f35;
+      font-size: 1.4rem;
+    }
+
+    .card-text {
+      color: #5c5047;
+      font-size: 1.1rem;
+    }
+
+    /* Sección de presentación */
+    .presentacion {
+      background-color: #e9dfd1; /* beige más oscuro */
+      padding: 50px 20px;
+      border-radius: 15px;
+      margin: 60px auto;
+      max-width: 1000px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .presentacion h3 {
+      font-weight: bold;
+      color: #4a3f35;
+      margin-bottom: 20px;
+    }
+
+    .presentacion p {
+      font-size: 1.1rem;
+      color: #5c5047;
+      line-height: 1.8;
+    }
+
+
+
+
+
+
+
+
+
+
+
+.servisecu{
+color:#4a3f35; font-weight:bold; margin-bottom:15px;
+}
+.psecu{
+    color:#5c5047; font-size:1.1rem; line-height:1.7;
+}
+.servicios-adicionales{
+background-color:#e9dfd1; border-radius:15px; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+
+
+

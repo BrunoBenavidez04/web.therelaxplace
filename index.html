@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spa - The Relax Place</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+
+
+
+
+
+    <link rel="stylesheet" href="lag.css">
+
+
+<header>
+<h2>The Relax Place</h2>
+</header>
+<br>
+<hr>
+
+<div class="linkes">
+<div class="link">
+      <a href="inisecion.html" class="btn-elegante">Iniciar secion</a>
+      <a href="tusturnos.html" class="btn-elegante">Tus turnos</a>
+    <a href="turno.html" class="btn-elegante">Reserva turno</a>
+    <a href="promociones.html" class="btn-elegante">Promociones</a>
+    <a href="servicios.html" class="btn-elegante">Nuestros servicios</a>
+</div>
+</div>
+<hr>
+<br>
+
+<h1 class="titulo">Los servicios más solicitados</h1>
+
+<!-- Servicios -->
+<section id="servicios" class="container">
+  <div class="row g-5">
+    <div class="col-md-6">
+      <div class="card">
+        <img src="ft/masaje piedras.jpg">
+        <div class="card-body">
+          <h5 class="card-title">Masaje con piedras</h5>
+          <p class="card-text">Relaja los músculos y libera tensiones con piedras calientes terapéuticas.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card">
+        <img src="ft/facia.png">
+        <div class="card-body">
+          <h5 class="card-title">Limpieza facial</h5>
+          <p class="card-text">Mejora la salud y apariencia de tu piel con un tratamiento purificador.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card">
+        <img src="ft/exfoliante corporal.jpg">
+        <div class="card-body">
+          <h5 class="card-title">Exfoliación corporal</h5>
+          <p class="card-text">Renueva tu piel eliminando células muertas y estimulando su regeneración.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card">
+        <img src="ft/masaje pedicura.jpg">
+        <div class="card-body">
+          <h5 class="card-title">Masaje de pedicura</h5>
+          <p class="card-text">Alivia la tensión y el dolor, reduce el estrés, y promueve un estado de relajación general.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="servicios-adicionales container my-5 p-4" >
+<h4 class="servisecu">También ofrecemos otros servicios exclusivos</h4>
+<p class="psecu">
+Disfruta de momentos inolvidables con experiencias únicas como sesiones de sauna, encuentros entre amigas, tiempo de pareja y relajación en nuestra piscina y jacuzzi climatizados. Cada detalle está pensado para tu bienestar y el de quienes más quieres.
+</p>
+</section>
+
+
+<section class="container my-5">
+  <h3 class="text-center mb-4" style="color:#4a3f35; font-weight:bold;">Galería de experiencias</h3>
+  <div id="galeriaSpa" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <!-- Primera imagen -->
+      <div class="carousel-item active">
+        <img src="ft/pareja.jpg" class="d-block w-100" alt="Masaje de pareja" style="border-radius:15px; height:400px; object-fit:cover;">
+        <div class="carousel-caption d-none d-md-block" style="background-color:rgba(232, 223, 209,0.6); border-radius:10px;">
+          <h5 style="color:#4a3f35;">Tiempo de pareja</h5>
+        </div>
+      </div>
+
+      <!-- Segunda imagen -->
+      <div class="carousel-item">
+        <img src="ft/amigas.jpg" class="d-block w-100" alt="Exfoliación corporal" style="border-radius:15px; height:400px; object-fit:cover;">
+        <div class="carousel-caption d-none d-md-block" style="background-color:rgba(232, 223, 209,0.6); border-radius:10px;">
+          <h5 style="color:#4a3f35;">Encuentro de amigas</h5>
+        </div>
+      </div>
+
+      <!-- Tercera imagen -->
+      <div class="carousel-item">
+        <img src="ft/jaca.webp" class="d-block w-100" alt="Limpieza facial" style="border-radius:15px; height:400px; object-fit:cover;">
+        <div class="carousel-caption d-none d-md-block" style="background-color:rgba(232, 223, 209,0.6); border-radius:10px;">
+          <h5 style="color:#4a3f35;">Piscina y jacuzzi climatizados</h5>
+        </div>
+      </div>
+
+      <!-- Cuarta imagen -->
+      <div class="carousel-item">
+        <img src="ft/sauna.png" class="d-block w-100" alt="Pedicura y spa" style="border-radius:15px; height:400px; object-fit:cover;">
+        <div class="carousel-caption d-none d-md-block" style="background-color:rgba(232, 223, 209,0.6); border-radius:10px;">
+          <h5 style="color:#4a3f35;">Seción de sauna</h5>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Controles -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#galeriaSpa" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#galeriaSpa" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+
+  </div>
+</section>
+
+<!-- Sección de presentación -->
+<section class="presentacion container">
+  <h3>Un lugar para desconectar</h3>
+  <p>
+    En el corazón de la ciudad se encuentra <strong>The Relax Place</strong>, un santuario de calma y sofisticación. 
+    Un espacio diseñado para desconectar del mundo exterior y sumergirse en una experiencia de bienestar absoluto.
+  </p>
+  <p>
+    Nuestros tratamientos exclusivos, masajes terapéuticos y rituales de relajación están a cargo de profesionales especializados 
+    que garantizan un cuidado integral de tu cuerpo y mente. Cada detalle ha sido creado para brindarte confort, armonía y renovación.
+  </p>
+  <p>
+    En <strong>The Relax Place</strong>, la relajación alcanza su máxima expresión. 
+    Permítete disfrutar de un momento único y descubre tu verdadero oasis de serenidad en la ciudad.
+  </p>
+</section>
+
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-4 mt-5">
+  <p>&copy; 2025 The Relax Place | San Nicolás, Buenos Aires</p>
+  <p>Síguenos en 
+    <a href="#" class="text-white">Instagram</a> | 
+    <a href="#" class="text-white">Facebook</a>
+  </p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

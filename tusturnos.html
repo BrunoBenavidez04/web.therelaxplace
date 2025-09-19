@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tus Turnos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+<link rel="stylesheet" href="tusturnos.css">
+
+</head>
+<body>
+  <a href="index.html" class="back-arrow">
+    <i class="fa-solid fa-arrow-left fa-2x"></i>
+  </a>
+
+  <div class="container">
+    <h2 class="titu">Mis turnos reservados</h2>
+
+    <div id="listaTurnos"></div>
+    <div class="text-center mt-4">
+      <a href="turno.html" class="btn btn-primary ba">Reservar otro turno</a>
+      <button id="eliminarTodos" class="btn btn-danger">Eliminar todos</button>
+    </div>
+  </div>
+
+  <script>
+    const listaTurnos = document.getElementById("listaTurnos");
+
+    function cargarTurnos() {
+      listaTurnos.innerHTML = "";
+      const turnos = JSON.parse(localStorage.getItem("turnos")) || [];
+
+if (turnos.length === 0) {
+  listaTurnos.innerHTML = "<div class='text-center'><p class='nt'>No tienes turnos reservados aún.</p></div>";
+  return;
+}
+      turnos.forEach((turno, index) => {
+        if (!turno.nombre || !turno.servicio) return;
+
+        const div = document.createElement("div");
+        div.classList.add("turno-card");
+
+        div.innerHTML = `
+          <div class="turno-info">
+            <strong>Turno ${index + 1}</strong><br>
+            <b>Nombre:</b> ${turno.nombre}<br>
+            <b>Servicio:</b> ${turno.servicio}<br>
+            <b>Fecha:</b> ${turno.fecha}<br>
+            <b>Hora:</b> ${turno.hora}
+          </div>
+          <button class="btn btn-sm btn-danger btn-eliminar">Eliminar</button>
+        `;
+
+        div.querySelector(".btn-eliminar").addEventListener("click", () => {
+          turnos.splice(index, 1);
+          localStorage.setItem("turnos", JSON.stringify(turnos));
+          cargarTurnos();
+        });
+
+        listaTurnos.appendChild(div);
+      });
+    }
+
+    document.getElementById("eliminarTodos").addEventListener("click", () => {
+      if (confirm("¿Estás seguro que quieres eliminar todos los turnos?")) {
+        localStorage.removeItem("turnos");
+        cargarTurnos();
+      }
+    });
+
+    cargarTurnos();
+  </script>
+</body>
+</html>
